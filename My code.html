@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HALIDAY Special Treat - Eatery & Catering</title>
+<meta name="description" content="HALIDAY Special Treat - Delicious meals, pastries, and catering services. Taste the holiday everyday.">
+<style>
+  :root{
+    --primary: #D97706;
+    --primary-dark: #B45309;
+    --bg: #FFF7ED;
+    --text: #1F2937;
+    --muted: #6B7280;
+    --white: #ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+  body{background:var(--bg); color:var(--text); line-height:1.6;}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;border-radius:12px;}
+  
+  /* Navbar */
+  header{
+    background:var(--white);
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    position:sticky; top:0; z-index:1000;
+  }
+  .container{max-width:1100px;margin:0 auto;padding:0 20px;}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;}
+  .logo{font-size:1.4rem;font-weight:800;color:var(--primary);}
+  .logo span{color:var(--text);}
+  .nav-links{display:flex;gap:24px;list-style:none;}
+  .nav-links a{font-weight:500;}
+  .btn{background:var(--primary);color:var(--white);padding:10px 18px;border-radius:8px;font-weight:600;transition:0.3s;}
+  .btn:hover{background:var(--primary-dark);}
+  .menu-toggle{display:none;cursor:pointer;font-size:1.5rem;}
+  
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:80px 0;}
+  .hero h1{font-size:2.8rem;line-height:1.2;margin-bottom:16px;}
+  .hero h1 span{color:var(--primary);}
+  .hero p{color:var(--muted);margin-bottom:24px;font-size:1.1rem;}
+  
+  /* Sections */
+  section{padding:70px 0;}
+  .section-title{text-align:center;font-size:2rem;margin-bottom:40px;}
+  .section-title span{color:var(--primary);}
+  
+  /* Menu */
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;}
+  .card{background:var(--white);padding:16px;border-radius:16px;box-shadow:0 4px 12px rgba(0,0,0,0.05);transition:0.3s;}
+  .card:hover{transform:translateY(-5px);}
+  .card h3{margin:12px 0 6px;font-size:1.1rem;}
+  .price{color:var(--primary);font-weight:700;}
+  
+  /* About */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+  
+  /* Contact */
+  .contact-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+  form{display:flex;flex-direction:column;gap:14px;}
+  input,textarea{padding:12px;border:1px solid #E5E7EB;border-radius:8px;font-size:1rem;}
+  textarea{resize:vertical;min-height:120px;}
+  
+  /* Footer */
+  footer{background:var(--text);color:var(--white);text-align:center;padding:30px 0;margin-top:40px;}
+  .socials{display:flex;gap:16px;justify-content:center;margin:16px 0;}
+  
+  /* Responsive */
+  @media(max-width:900px){
+    .hero,.about,.contact-wrapper{grid-template-columns:1fr;}
+    .hero h1{font-size:2.2rem;}
+  }
+  @media(max-width:700px){
+    .nav-links{position:absolute;top:70px;left:0;right:0;background:var(--white);flex-direction:column;gap:0;
+      display:none;box-shadow:0 10px 20px rgba(0,0,0,0.05);}
+    .nav-links.show{display:flex;}
+    .nav-links li{padding:14px 20px;border-top:1px solid #F3F4F6;}
+    .menu-toggle{display:block;}
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">HALIDAY <span>Special Treat</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn">Order Now</a>
+      <div class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('show')">☰</div>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="container hero">
+  <div>
+    <h1>Taste The <span>Holiday</span> Everyday</h1>
+    <p>Welcome to HALIDAY Special Treat. We serve delicious local & continental dishes, pastries, small chops and catering for all your events. Freshly made with love.</p>
+    <a href="#menu" class="btn">View Our Menu</a>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Assorted food platter">
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu">
+  <div class="container">
+    <h2 class="section-title">Our <span>Special Menu</span></h2>
+    <div class="menu-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908177453-7462950a6a3b?q=80&w=800&auto=format&fit=crop" alt="Jollof Rice">
+        <h3>Jollof Rice & Chicken</h3>
+        <p>Signature party jollof with grilled chicken and plantain.</p>
+        <p class="price">₦3,500</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=800&auto=format&fit=crop" alt="Pasta">
+        <h3>Creamy Pasta</h3>
+        <p>Penne pasta in creamy sauce with veggies and chicken.</p>
+        <p class="price">₦3,000</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=800&auto=format&fit=crop" alt="Small Chops">
+        <h3>Small Chops Platter</h3>
+        <p>Spring rolls, samosa, puff and peppered chicken.</p>
+        <p class="price">₦5,000</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?q=80&w=800&auto=format&fit=crop" alt="Cakes">
+        <h3>Birthday Cakes</h3>
+        <p>Custom cakes for birthdays, weddings and special events.</p>
+        <p class="price">From ₦15,000</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container about">
+    <div>
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1200&auto=format&fit=crop" alt="Chef cooking">
+    </div>
+    <div>
+      <h2 class="section-title" style="text-align:left;">About <span>HALIDAY</span></h2>
+      <p>At HALIDAY Special Treat, we believe food is celebration. Founded with the goal of bringing "holiday vibes" to everyday meals, we specialize in tasty, hygienic, and beautifully presented food.</p>
+      <p>Whether it’s a quick lunch, weekend treat, or full event catering, we’ve got you covered. All our meals are made with fresh ingredients and served with a smile.</p>
+      <a href="#contact" class="btn">Book Catering</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="contact-wrapper">
+      <form onsubmit="alert('Thank you! We will contact you soon.'); return false;">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Your Phone Number" required>
+        <textarea placeholder="Your Message / Order" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div>
+        <h3>Visit Us</h3>
+        <p><b>Address:</b> 16b Adedapo str iyana era, Lagos, Nigeria</p>
+        <p><b>Phone:</b> +234 70 1010 1320/+234 81 6285 5789</p>
+        <p><b>Hours:</b> Mon - Sun: 8am - 10pm</p>
+        <div class="socials">
+          <a href="#">Instagram</a> | <a href="#">WhatsApp</a> | <a href="#">Facebook</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>© 2026 HALIDAY Special Treat. All rights reserved.</p>
+    <p>Taste the holiday everyday 🍰</p>
+  </div>
+</footer>
+
+<script>
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.onclick = e=>{
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+      document.getElementById('navLinks').classList.remove('show');
+    }
+  })
+</script>
+
+</body>
+</html>
